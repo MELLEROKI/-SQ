@@ -1,0 +1,6 @@
+pytest
+requests
+requests-mock
+python-dotenv
+openpyxl
+pandas
